@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#0b1718" />
+  <title>Rang-e-Sheher — Karachi Drive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="scene" aria-label="3D driving game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">ر</span><div><b>RANG-E-SHEHER</b><small>OPEN CITY · KARACHI</small></div></div>
+      <div class="weather"><span class="sun-icon">☀</span><span>29°</span><i></i><span>GULSHAN</span></div>
+      <button id="sound-toggle" class="icon-btn" aria-label="Toggle sound">♫ <small>SOUND</small></button>
+    </header>
+    <section class="mission-card glass">
+      <div class="eyebrow"><span class="live-dot"></span> ACTIVE MISSION <span class="mission-no">01 / 04</span></div>
+      <h1 id="mission-title" dir="rtl">بازار کا راستہ</h1>
+      <p id="mission-description">Deliver the parcel to Saddar Bazaar</p>
+      <div class="mission-progress"><span id="progress-fill"></span></div>
+      <div class="mission-foot"><span id="mission-distance">1.2 KM</span><span>REWARD <b>₨ 2,500</b></span></div>
+    </section>
+    <aside class="minimap glass"><div class="map-title"><span>●</span> KARACHI <small>LIVE MAP</small></div><div class="map-grid"><svg viewBox="0 0 180 130" aria-label="Mini map"><path class="map-road" d="M-5 102 L65 64 102 73 188 20 M-8 35 L58 50 91 19 180 43 M34 140 L61 66 77 -5 M115 140 L103 74 123 49 126 -7 M-5 76 L185 91"/><path class="map-route" d="M37 102 L65 64 103 73 147 40"/><circle cx="37" cy="102" r="4" class="map-player"/><path class="map-pin" d="M147 31c-7 0-10 5-10 10 0 7 10 17 10 17s10-10 10-17c0-5-3-10-10-10zm0 7a3 3 0 1 1 0 6 3 3 0 0 1 0-6"/></svg><span class="map-label">SADDAR</span></div></aside>
+    <div class="speed-card glass"><div class="speed-ring"><div><strong id="speed">00</strong><small>KM/H</small></div></div><div class="gear"><small>GEAR</small><b id="gear">N</b></div></div>
+    <div class="location"><span class="loc-pin">⌖</span><div><b id="street-name">BURNS ROAD</b><small>Karachi, Sindh</small></div></div>
+    <div id="subtitle" class="subtitle" dir="rtl">"چلو، آج شہر کا چکر لگاتے ہیں!"</div>
+    <div class="objective-hint"><span>✦</span> FOLLOW THE GOLD ROUTE <b>↗</b></div>
+    <div class="controls-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> DRIVE <span>·</span> <kbd>SPACE</kbd> BRAKE <span>·</span> <kbd>C</kbd> CAMERA</div>
+    <div class="touch-controls" aria-label="Touch driving controls"><button data-control="left">◀</button><button data-control="brake">▼</button><button data-control="right">▶</button><button data-control="forward">▲</button></div>
+    <div id="start-overlay" class="start-overlay"><div class="intro-card"><div class="intro-emblem">ر</div><p class="eyebrow">A FICTIONAL OPEN-CITY DRIVE</p><h2>Every street<br/><em>has a story.</em></h2><p class="intro-copy">The city is waking up. Pick up a parcel, weave through the bazaar, and find your own way across Karachi.</p><div class="intro-tags"><span>کراچی</span><span>FREE ROAM</span><span>4 MISSIONS</span></div><button id="start-button" class="start-button">START YOUR DRIVE <span>↗</span></button><small class="intro-note">WASD / ARROWS TO DRIVE · MADE FOR KEYBOARD & TOUCH</small></div></div>
+    <div id="mission-toast" class="mission-toast"><span>✓</span><div><b>MISSION COMPLETE</b><small>Nice driving. The city is yours.</small></div><strong>+ ₨ 2,500</strong></div>
+    <div id="pause-indicator" class="pause-indicator">PAUSED <small>PRESS ESC TO RETURN</small></div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
