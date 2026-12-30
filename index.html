@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101c22" />
+  <title>پاکستان سٹی: اوپن ورلڈ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" aria-label="پاکستان سٹی گیم"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <button id="map-toggle" class="icon-btn" aria-label="نقشہ">⌖</button>
+      <div class="brand"><span class="brand-mark">P</span><div><b>پاکستان سٹی</b><small>OPEN WORLD • KARACHI DISTRICT</small></div></div>
+      <div class="wanted" aria-label="پولیس کی توجہ"><span class="wanted-label">مطلوب</span><div id="stars">☆☆☆☆☆</div></div>
+      <button id="pause-btn" class="icon-btn" aria-label="اختیارات">Ⅱ</button>
+    </header>
+    <section class="mission-card" id="mission-card">
+      <div class="mission-kicker"><span class="live-dot"></span> <span id="mission-label">موجودہ مشن</span></div>
+      <div class="mission-title" id="mission-title">شہر میں پہنچیں</div>
+      <div class="mission-bottom"><span id="mission-objective">نشان تک پہنچیں</span><span id="mission-step">01 / 10</span></div>
+      <div class="mission-progress"><i id="mission-progress"></i></div>
+    </section>
+    <div class="district-tag"><span class="pin">⌖</span><span id="district-name">صدر بازار</span><span class="weather">☀  28°</span></div>
+    <div class="toast" id="toast"></div>
+    <div class="interaction" id="interaction"><span class="keycap">E</span><span id="interaction-text">بات کریں</span></div>
+    <div class="map-panel" id="map-panel"><div class="map-head">نقشہ <button id="close-map">×</button></div><div class="map-canvas-wrap"><canvas id="minimap" width="260" height="260"></canvas></div><div class="map-legend"><i></i> آپ کی جگہ <b>●</b> مشن</div></div>
+    <div class="mobile-controls" id="mobile-controls">
+      <div class="move-pad"><div class="stick" id="stick"><i></i></div><span class="pad-label">چلیں</span></div>
+      <div class="action-pad"><button id="action-btn" class="action-btn"><b>●</b><small>ایکشن</small></button><button id="jump-btn" class="round-btn"><b>↟</b><small>چھلانگ</small></button><button id="enter-btn" class="round-btn enter-btn"><b>↗</b><small>گاڑی</small></button></div>
+      <div class="drive-pad" id="drive-pad"><button data-drive="left">◀</button><button data-drive="right">▶</button><button data-drive="brake">▾<small>بریک</small></button><button data-drive="gas" class="gas">▲<small>رفتار</small></button><button data-drive="handbrake">✦<small>ہینڈ بریک</small></button></div>
+    </div>
+    <section id="overlay" class="overlay">
+      <div class="overlay-backdrop"></div>
+      <div class="menu-card" id="menu-card">
+        <div class="menu-top"><span class="season-tag">کراچی • 2026</span><span class="menu-line"></span></div>
+        <div class="game-title"><div class="title-kicker">ایک نئی کہانی، ایک اپنا شہر</div><h1>پاکستان<br><em>سٹی</em></h1><div class="title-sub">اوپن ورلڈ</div></div>
+        <p class="menu-desc">گلیوں سے شاہراہوں تک—شہر آپ کا ہے۔<br>اپنے سفر کی کہانی خود لکھیں۔</p>
+        <button id="start-btn" class="primary-btn">کھیل شروع کریں <span>←</span></button>
+        <div class="menu-actions"><button id="missions-btn">مشنز <span>↗</span></button><button id="settings-btn">اختیارات <span>⚙</span></button><button id="wardrobe-btn">لباس <span>◈</span></button></div>
+        <div class="menu-footer"><span><i class="online-dot"></i> آف لائن کھیل</span><span>ورژن 1.0</span></div>
+      </div>
+      <div class="panel-card hidden" id="subpanel"></div>
+    </section>
+    <aside class="speedometer" id="speedometer"><div class="speed-number" id="speed">00</div><span>KM/H</span><i></i></aside>
+    <div class="help-pill" id="help-pill">WASD حرکت <span>•</span> E ایکشن <span>•</span> M نقشہ</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
